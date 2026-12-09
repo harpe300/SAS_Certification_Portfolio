@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T09:12:40Z",
+  "_captured_run_id": "r_d5f1a3e27bab46cd8609e96459a1de2a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IML",
+    "NOTE: PROC IML elapsed:",
+    "NOTE: PROC SORT data=WORK.D2_ONE",
+    "NOTE: The data set WORK.D2_ONE has 10 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

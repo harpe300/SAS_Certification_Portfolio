@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* 4.26 */
+5
+6          proc iml;
+7          at = {1 2 3 4 5 6 7 8 9 11, 18.95 19.00 17.95 15.54 14.00 12.95 8.94 7.49 6.00 3.99};
+8          a = t(at);
+9          Scov   = cov(a);
+10         Sinv   = inv(Scov);
+11         x_bar  = mean(a);
+12         x_bart = t(x_bar);
+13         diff = at - x_bart;
+14         difft = t(diff);
+15         dist2 = difft*Sinv*diff;
+16         d2 = vecdiag(dist2);
+17           probs = (rank(d2) - j(10,1,.5))/10;   /* contains (r-.5)/n  values */
+18            quants = quantile('chisquare', probs, 2);
+19         print a at Scov Sinv x_bar x_bart diff difft dist2 d2 probs quants;
+20         create d2_one from d2;
+21         append from d2;
+22         create a26 from a;
+23         append from a;
+24         quit;
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+25
+26         proc sort data = d2_one;
+27         	by col1;
+28         run;
+NOTE: PROC SORT data=WORK.D2_ONE
+
+NOTE: There were 10 observations read from the data set WORK.D2_ONE.
+NOTE: The data set WORK.D2_ONE has 10 observations and 1 variables.
+NOTE: PROC SORT statement used.
+29
+30         data plot;
+31         	set d2_one;
+32         	rename col1 = d2;
+33         	input quantiles;
+34         	datalines;
+45         	;
+46         run;
+NOTE: DATA WORK.PLOT
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: There were 10 observations read from the data set WORK.D2_ONE.
+NOTE: The data set WORK.PLOT has 10 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+47
+48         proc sgplot data=plot;
+49            scatter y=d2 x=quantiles;
+50         run;
+NOTE: PROC SGPLOT data=WORK.PLOT
+
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw8_hotelling_t2",
+  "source_file": "STA4702_bind/homework/eight/HW8.sas",
+  "source_blob_sha": "96cf7f0e14bc8de496134b487a62fabd846a6497",
+  "source_commit": "9bea8bbeb0815847a671f538cbacdb376bed5143",
+  "notes": "Hotelling T2 test (PROC IML) on the 5.1 example, lines 30-62 of HW8.sas unchanged"
+}

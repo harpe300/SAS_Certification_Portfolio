@@ -1,0 +1,229 @@
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.BODYFAT           Observations          40
+                          Member Type          DATA                   Variables             16
+                          Engine               PARQUET                Indexes               0
+                          Created              12/09/2026 09:12:05    Deleted Observations  0
+                          Last Modified        12/09/2026 09:12:05    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_5bd44b3a1a154e45921b98607782cf90/work/416a88d4-cd9d-4b4d-a9da-cf704e20d710/bodyfat.parque
+                   t
+Release Created    1.5.137
+Host Created       LINUX
+Inode Number       15532332
+Access Permission  rw-r--r--
+File Size (bytes)  10838
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              2    abdom       Num       8
+                                              3    adipos      Num       8
+                                              4    age         Num       8
+                                              5    ankle       Num       8
+                                              6    biceps      Num       8
+                                              7    chest       Num       8
+                                              1    fat         Num       8
+                                              8    forearm     Num       8
+                                              9    free        Num       8
+                                             10    height      Num       8
+                                             11    hip         Num       8
+                                             12    knee        Num       8
+                                             13    neck        Num       8
+                                             14    thigh       Num       8
+                                             15    weight      Num       8
+                                             16    wrist       Num       8
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: fat                                                 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                Adjusted R-Square Selection Method                                                 
+
+Model Index  Number in Model  Adjusted R-Square  R-Square  Variables in Model                                                      
+-----------  ---------------  -----------------  --------  ------------------------------------------------------------------------
+          1               10             0.9795    0.9848  abdom age ankle biceps forearm height hip knee thigh weight             
+          2                9             0.9795    0.9843  abdom age ankle biceps forearm height knee thigh weight                 
+          3               10             0.9793    0.9846  abdom age ankle biceps forearm height knee thigh weight wrist           
+          4               11             0.9793    0.9851  abdom adipos age ankle biceps forearm height hip knee thigh weight      
+          5               10             0.9793    0.9846  abdom age ankle biceps forearm height knee neck thigh weight            
+          6                9             0.9792    0.9840  abdom age ankle biceps forearm height hip thigh weight                  
+          7                9             0.9792    0.9840  abdom age biceps forearm height hip neck thigh weight                   
+          8               11             0.9792    0.9851  abdom age ankle biceps forearm height hip knee neck thigh weight        
+          9                9             0.9792    0.9840  abdom age biceps forearm height hip knee thigh weight                   
+         10                8             0.9792    0.9835  abdom age biceps forearm height hip thigh weight                        
+         11               12             0.9792    0.9856  abdom adipos age ankle biceps forearm height hip knee thigh weight wrist
+         12               11             0.9792    0.9851  abdom age ankle biceps forearm height hip knee thigh weight wrist       
+         13                8             0.9792    0.9835  abdom age biceps forearm height knee thigh weight                       
+         14                8             0.9792    0.9835  abdom age biceps forearm height neck thigh weight                       
+         15                8             0.9792    0.9834  abdom age ankle biceps forearm height thigh weight                      
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  resid  (Residual)
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean               1.6964E-14    Sum Observations    6.7857E-13
+                            Std Deviation      0.63101741    Variance            0.39818297
+                            Skewness           -0.1007777    Kurtosis            -0.5142065
+                            Uncorrected SS     15.5291357    Corrected SS        15.5291357
+                            Coeff Variation    3.71970E15    Std Error Mean      0.09977261
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            0.63102
+                                 Median   -0.06861     Variance                 0.39818
+                                 Mode           .      Range                    2.59405
+                                                       Interquartile Range      0.97693
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   1.7E-13    Pr > |t|    1.0000
+                                    Sign           M        -3    Pr >= |M|   0.4296
+                                    Signed Rank    S        -4    Pr >= |S|   0.9579
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.979868    Pr < W       0.6846
+                              Kolmogorov-Smirnov    D     0.077470    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.042831    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.265619    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level         Quantile
+                                                ----------  ----------
+                                                100% Max     1.1384312
+                                                99%          1.1384312
+                                                95%          1.0204000
+                                                90%          0.8477483
+                                                75% Q3       0.5210160
+                                                50% Median  -0.0686096
+                                                25% Q1      -0.4559170
+                                                10%         -0.7403399
+                                                5%          -1.0210296
+                                                1%          -1.4556186
+                                                0% Min      -1.4556186
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        -1.455619        36  0.754778        16
+                                        -1.219120         2  0.940718        13
+                                        -0.822939        34  0.957051        29
+                                        -0.792652         1  1.083749         3
+                                        -0.688027        14  1.138431         5
+
+
+
+
+      Fitted Normal Distribution for resid (Residual)
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu         1.7E-14
+Std Dev     Sigma     0.631017
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.07746993   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.04283133   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.26561929   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     -1.45562     -1.46797
+     5.0     -1.02103     -1.03793
+    10.0     -0.74034     -0.80868
+    25.0     -0.45592     -0.42561
+    50.0     -0.06861      0.00000
+    75.0      0.52102      0.42561
+    90.0      0.84775      0.80868
+    95.0      1.02040      1.03793
+    99.0      1.13843      1.46797
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: fat                                                 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                  12   860.57414  71.71451     12.06    <.0001
+                          Error                  27   160.52486   5.94537                    
+                          Corrected Total        39  1021.09900                              
+
+                               Root MSE             2.43831    R-Square            0.8428
+                               Dependent Mean      25.50500    Adj R-Sq            0.7729
+                               Coeff Var            9.56013
+
+                                                  Parameter Estimates                       
+
+                           Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  --------  --------------  --------  --------
+                           Intercept         1  -8.04058        23.84568     -0.34    0.7386
+                           abdom             1   0.22918         0.09004      2.55    0.0169
+                           adipos            1  -0.01250         0.17882     -0.07    0.9448
+                           ankle             1  -0.47885         0.43962     -1.09    0.2857
+                           biceps            1   0.92710         0.19836      4.67    <.0001
+                           chest             1  -0.07624         0.05729     -1.33    0.1944
+                           forearm           1  -0.11588         0.26635     -0.44    0.6670
+                           free              1  -0.01537         0.02093     -0.73    0.4693
+                           height            1  -0.49975         0.20751     -2.41    0.0231
+                           knee              1  -0.48312         0.25482     -1.90    0.0687
+                           thigh             1   0.25026         0.11260      2.22    0.0348
+                           weight            1   0.17690         0.07061      2.51    0.0186
+                           wrist             1   0.22861         0.55027      0.42    0.6811
+
+                                   
+                                          -------------------------  --------
+                                          Durbin-Watson D               1.727
+                                          Pr < DW                      0.2361
+                                          Pr > DW                      0.7639
+                                          Number of Observations           40
+                                          1st Order Autocorrelation     0.055
+
+

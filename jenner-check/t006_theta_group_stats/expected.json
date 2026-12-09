@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T09:12:40Z",
+  "_captured_run_id": "r_5211ef20c1014bf79bdb33da0d800547",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYLIB.ST81_GNG_61_THETA2_2PC_MV has 30 observations and 14 variables.",
+    "NOTE: The data set WORK.THETA has 30 observations and 14 variables.",
+    "NOTE: PROC CORR data=WORK.THETA",
+    "NOTE: PROC REG data=WORK.THETA"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,102 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the theta data library */
+5          libname mylib '.';
+NOTE: Library MYLIB assigned path=..
+6          data mylib.st81_gng_61_theta2_2pc_MV;
+7          	input EXT_pro_159 EXT_pro_100 nemt ext_grp_100 TPC2m61G TPC2m61N TPC2m61O TPC2m61D;
+8          	EXT_pro_159log=log(EXT_pro_159);
+9          	EXT_pro_100sqrt=sqrt(EXT_pro_100);
+10         	TPC2m61Glog=log(TPC2m61G);
+11         	TPC2m61Nlog=log(TPC2m61N);
+12         	TPC2m61Olog=log(TPC2m61O);
+13         	TPC2m61Dlog=log(TPC2m61D);
+14         	datalines;
+45         	;
+46         run;
+NOTE: DATA MYLIB.ST81_GNG_61_THETA2_2PC_MV
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set MYLIB.ST81_GNG_61_THETA2_2PC_MV has 30 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+47
+48
+49         libname mylib '.';
+NOTE: Library MYLIB assigned path=..
+50
+51         data theta;
+52         	set mylib.st81_gng_61_theta2_2pc_MV;
+53         run;
+NOTE: DATA WORK.THETA
+
+
+NOTE: There were 30 observations read from the data set MYLIB.ST81_GNG_61_THETA2_2PC_MV.
+NOTE: The data set WORK.THETA has 30 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+54
+55
+56         proc corr data = theta pearson spearman;
+57         	var EXT_pro_159log EXT_pro_100sqrt nemt EXT_pro_159 EXT_pro_100;
+58         run;
+NOTE: PROC CORR data=WORK.THETA
+
+59
+60         proc corr data = theta pearson spearman plots = matrix;
+61         	var TPC2m61G TPC2m61N TPC2m61O TPC2m61D TPC2m61Glog TPC2m61Nlog TPC2m61Olog TPC2m61Dlog;
+62         run;
+NOTE: PROC CORR data=WORK.THETA
+
+63
+64         proc corr data = theta pearson spearman plots = matrix;
+65         	var TPC2m61G TPC2m61N TPC2m61O TPC2m61D;
+66         	with EXT_pro_159log EXT_pro_100sqrt nemt EXT_pro_159 EXT_pro_100;
+67         run;
+NOTE: PROC CORR data=WORK.THETA
+
+68
+69         proc corr data = theta pearson spearman plots = matrix;
+70         	var TPC2m61Glog TPC2m61Nlog TPC2m61Olog TPC2m61Dlog;
+71         	with EXT_pro_159log EXT_pro_100sqrt nemt EXT_pro_159 EXT_pro_100;
+72         run;
+NOTE: PROC CORR data=WORK.THETA
+
+73
+74         proc reg data = theta;
+75         	model EXT_pro_159log = TPC2m61Glog TPC2m61Nlog;
+76         run; quit;
+NOTE: PROC REG data=WORK.THETA
+
+77
+78         proc sort data = theta;
+79         	by ext_grp_100;
+80         run;
+NOTE: PROC SORT data=WORK.THETA
+
+NOTE: There were 30 observations read from the data set WORK.THETA.
+NOTE: The data set WORK.THETA has 30 observations and 14 variables.
+NOTE: PROC SORT statement used.
+81
+82         proc npar1way data = theta wilcoxon correct = no;
+83         	class ext_grp_100;
+84         	var TPC2m61Nlog;
+85         	where ext_grp_100 ne 2;
+86         run;
+NOTE: PROC NPAR1WAY data=WORK.THETA
+
+87
+88         proc ttest data = theta;
+89         	class ext_grp_100;
+90         	var TPC2m61N;
+91         	where ext_grp_100 ne 2;
+92         run;
+NOTE: PROC TTEST data=WORK.THETA
+
+NOTE: PROC TTEST statement used.
+

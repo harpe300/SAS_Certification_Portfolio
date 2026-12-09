@@ -1,0 +1,201 @@
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     1
+
+                                                  The TTEST Procedure
+                                                    Variable:  pulse
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     12   72.7500    4.2453    1.2255   66.0000   80.0000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                72.7500   70.5491     Infty    4.2453    3.0074    7.2080
+
+                                                    DF   t Value    Pr > t
+                                              --------  --------  --------
+                                                    11      2.24    0.0232
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     2
+
+                                                  The TTEST Procedure
+                                                    Variable:  score
+
+                 Gluc        Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 FastGluc                         12     103.3    8.1254    2.3456   92.0000     120.0
+                 PostGluc                         12     149.5   12.1693    3.5130     130.0     171.0
+                 Diff (1-2)  Pooled                   -46.2500   10.3468    4.2241                    
+                 Diff (1-2)  Satterthwaite            -46.2500              4.2241                    
+
+                 Gluc        Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 FastGluc                      103.3   98.0873     108.4    8.1254    5.7560   13.7960
+                 PostGluc                      149.5     141.8     157.2   12.1693    8.6206   20.6619
+                 Diff (1-2)  Pooled         -46.2500  -55.0102  -37.4898   10.3468    8.0022   14.6444
+                 Diff (1-2)  Satterthwaite  -46.2500  -55.0854  -37.4146                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22    -10.95    <.0001
+                                 Satterthwaite  Unequal      19.182    -10.95    <.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      2.24    0.1961
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     3
+
+                                                  The TTEST Procedure
+                                            Difference:  FastGluc - PostGluc
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     12  -46.2500    4.8641    1.4041  -52.0000  -38.0000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                               -46.2500  -49.3405  -43.1595    4.8641    3.4457    8.2586
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    11    -32.94    <.0001
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              machine          3  A B C   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+                                              Dependent Variable: diameter
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    machine                  2          0.7467          0.3733      22.40     0.0003
+                    Error                    9          0.1500          0.0167
+                    Corrected Total         11          0.8967
+
+                                   R-Square: 0.8327  Root MSE: 0.1291  Mean: 10.4167
+
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              machine          3  A B C   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+                                              Dependent Variable: diameter
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    machine                  2          0.7467          0.3733      22.40     0.0003
+                    Error                    9          0.1500          0.0167
+                    Corrected Total         11          0.8967
+
+                                   R-Square: 0.8327  Root MSE: 0.1291  Mean: 10.4167
+
+
+                                   Tukey's Studentized Range (HSD) Test for diameter
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       9
+                                Error Mean Square                              0.016667
+                                Critical Value of Studentized Range            3.94849
+                                Minimum Significant Difference                 0.2549
+
+                              Means with the same letter are not significantly different.
+
+                                      Tukey Grouping         Mean      N  machine
+
+                                                A      10.7500      4  B
+                                                B      10.3500      4  C
+                                                B
+                                                B      10.1500      4  A
+
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              operator         3  X Y Z   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+                                              Dependent Variable: diameter
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    operator                 2          0.2817          0.1408       2.06     0.1833
+                    Error                    9          0.6150          0.0683
+                    Corrected Total         11          0.8967
+
+                                   R-Square: 0.3141  Root MSE: 0.2614  Mean: 10.4167
+
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     7
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              operator         3  X Y Z   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+                                              Dependent Variable: diameter
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    operator                 2          0.2817          0.1408       2.06     0.1833
+                    Error                    9          0.6150          0.0683
+                    Corrected Total         11          0.8967
+
+                                   R-Square: 0.3141  Root MSE: 0.2614  Mean: 10.4167
+
+
+                                   Tukey's Studentized Range (HSD) Test for diameter
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       9
+                                Error Mean Square                              0.068333
+                                Critical Value of Studentized Range            3.94849
+                                Minimum Significant Difference                 0.5161
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                  Difference
+                                     operator        Between     Simultaneous 95%
+                                     Comparison        Means     Confidence Limits
+
+                                   Y - Z            0.1750      -0.3411       0.6911
+                                   Y - X            0.3750      -0.1411       0.8911
+                                   Z - Y           -0.1750      -0.6911       0.3411
+                                   Z - X            0.2000      -0.3161       0.7161
+                                   X - Y           -0.3750      -0.8911       0.1411
+                                   X - Z           -0.2000      -0.7161       0.3161
+
+
+

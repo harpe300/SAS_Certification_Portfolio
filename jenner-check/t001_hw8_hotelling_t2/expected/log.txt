@@ -1,0 +1,48 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* 5.1 */
+5
+6          data fiveone;
+7          	input x1 x2;
+8          	datalines;
+13         	;
+14
+NOTE: DATA WORK.FIVEONE
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.FIVEONE has 4 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15         proc iml;
+16           start hotel;
+17             mu0={7, 11};
+18             one=j(nrow(x),1,1);
+19             ident=i(nrow(x));
+20             ybar=x`*one/nrow(x);
+21             s=x`*(ident-one*one`/nrow(x))*x/(nrow(x)-1.0);
+22         	sinv = inv(s);
+23             print mu0 ybar;
+24             print s sinv;
+25             t2=nrow(x)*(ybar-mu0)`*inv(s)*(ybar-mu0);
+26             f=(nrow(x)-ncol(x))*t2/ncol(x)/(nrow(x)-1);
+27             df1=ncol(x);
+28             df2=nrow(x)-ncol(x);
+29             p=1-probf(f,df1,df2);
+30             print t2 f df1 df2 p;
+31           finish;
+32           use fiveone;
+33           read all var{x1 x2} into x;
+34           print x;
+35           run hotel;
+36         quit;
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+

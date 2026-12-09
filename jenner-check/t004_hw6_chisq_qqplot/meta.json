@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hw6_chisq_qqplot",
+  "source_file": "STA4702_bind/homework/six/HW6.sas",
+  "source_blob_sha": "609080c162528471e3c8eea80984a8b7095255c7",
+  "source_commit": "9bea8bbeb0815847a671f538cbacdb376bed5143",
+  "notes": "Squared-distance vs chi-square quantile example (4.26) in PROC IML plus the PROC SGPLOT scatter; first half of the 4.26 section, lines unchanged"
+}
