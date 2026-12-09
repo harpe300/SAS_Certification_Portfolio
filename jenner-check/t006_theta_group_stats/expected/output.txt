@@ -1,0 +1,408 @@
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     1
+
+                                                   The CORR Procedure
+
+                     5  Variables:  EXT_pro_159log EXT_pro_100sqrt nemt     EXT_pro_159 EXT_pro_100
+
+
+                                                   Simple Statistics
+
+                 Variable                N        Mean     Std Dev      Median     Minimum     Maximum
+
+                 EXT_pro_159log         30     3.77029     0.42197     3.74224     3.11352     4.36182
+                 EXT_pro_100sqrt        30     5.34176     1.03671     5.58965     3.31662     7.00000
+                 nemt                   30     5.06667     2.77841     6.00000     1.00000     9.00000
+                 EXT_pro_159            30    47.18667    19.16251    42.20000    22.50000    78.40000
+                 EXT_pro_100            30    29.57333    10.74882    31.25000    11.00000    49.00000
+
+
+                                        Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                EXT_pro_159log  EXT_pro_100sqrt          nemt   EXT_pro_159   EXT_pro_100
+
+               EXT_pro_159log          1.00000         -0.03967       0.15952       0.98910      -0.02725
+                                                         0.8351        0.3998        <.0001        0.8863
+
+               EXT_pro_100sqrt        -0.03967          1.00000      -0.30510      -0.02542       0.99586
+                                        0.8351                         0.1011        0.8939        <.0001
+
+               nemt                    0.15952         -0.30510       1.00000       0.16861      -0.29183
+                                        0.3998           0.1011                      0.3731        0.1176
+
+               EXT_pro_159             0.98910         -0.02542       0.16861       1.00000      -0.01468
+                                        <.0001           0.8939        0.3731                      0.9386
+
+               EXT_pro_100            -0.02725          0.99586      -0.29183      -0.01468       1.00000
+                                        0.8863           <.0001        0.1176        0.9386
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                EXT_pro_159log  EXT_pro_100sqrt          nemt   EXT_pro_159   EXT_pro_100
+
+               EXT_pro_159log          1.00000          0.00868       0.13657       1.00000       0.00868
+                                                         0.9637        0.4718        <.0001        0.9637
+
+               EXT_pro_100sqrt         0.00868          1.00000      -0.30786       0.00868       1.00000
+                                        0.9637                         0.0979        0.9637        <.0001
+
+               nemt                    0.13657         -0.30786       1.00000       0.13657      -0.30786
+                                        0.4718           0.0979                      0.4718        0.0979
+
+               EXT_pro_159             1.00000          0.00868       0.13657       1.00000       0.00868
+                                        <.0001           0.9637        0.4718                      0.9637
+
+               EXT_pro_100             0.00868          1.00000      -0.30786       0.00868       1.00000
+                                        0.9637           <.0001        0.0979        0.9637
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     2
+
+                                                   The CORR Procedure
+
+           8  Variables:  TPC2m61G TPC2m61N TPC2m61O TPC2m61D TPC2m61Glog TPC2m61Nlog TPC2m61Olog TPC2m61Dlog
+
+
+                                                   Simple Statistics
+
+                   Variable            N        Mean     Std Dev      Median     Minimum     Maximum
+
+                   TPC2m61G           30     3.24800     0.94622     3.45000     1.38000     4.78000
+                   TPC2m61N           30     3.01067     0.88171     3.00000     1.63000     4.44000
+                   TPC2m61O           30     2.62467     0.97092     2.46500     1.23000     3.98000
+                   TPC2m61D           30     2.24733     0.80408     2.10000     1.02000     3.97000
+                   TPC2m61Glog        30     1.12832     0.33835     1.23837     0.32208     1.56444
+                   TPC2m61Nlog        30     1.05753     0.31019     1.09847     0.48858     1.49065
+                   TPC2m61Olog        30     0.89179     0.39957     0.90194     0.20701     1.38128
+                   TPC2m61Dlog        30     0.74877     0.35666     0.74189     0.01980     1.37877
+
+
+                                       Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                      TPC2m61G      TPC2m61N      TPC2m61O      TPC2m61D   TPC2m61Glog   TPC2m61Nlog   TPC2m61Olog
+
+     TPC2m61G          1.00000      -0.08234       0.35201      -0.08216       0.98632      -0.11234       0.35453
+                                      0.6653        0.0564        0.6660        <.0001        0.5545        0.0546
+
+     TPC2m61N         -0.08234       1.00000       0.14598       0.00622      -0.10464       0.99149       0.13717
+                        0.6653                      0.4415        0.9740        0.5821        <.0001        0.4698
+
+     TPC2m61O          0.35201       0.14598       1.00000       0.10818       0.35182       0.13141       0.98938
+                        0.0564        0.4415                      0.5693        0.0566        0.4888        <.0001
+
+     TPC2m61D         -0.08216       0.00622       0.10818       1.00000      -0.08819       0.01660       0.14582
+                        0.6660        0.9740        0.5693                      0.6431        0.9306        0.4420
+
+     TPC2m61Glog       0.98632      -0.10464       0.35182      -0.08819       1.00000      -0.13905       0.35243
+                        <.0001        0.5821        0.0566        0.6431                      0.4637        0.0561
+
+     TPC2m61Nlog      -0.11234       0.99149       0.13141       0.01660      -0.13905       1.00000       0.12499
+                        0.5545        <.0001        0.4888        0.9306        0.4637                      0.5105
+
+     TPC2m61Olog       0.35453       0.13717       0.98938       0.14582       0.35243       0.12499       1.00000
+                        0.0546        0.4698        <.0001        0.4420        0.0561        0.5105
+
+     TPC2m61Dlog      -0.03543      -0.00848       0.10853       0.98105      -0.03875      -0.00187       0.14138
+                        0.8526        0.9645        0.5681        <.0001        0.8389        0.9922        0.4561
+
+
+                                                             TPC2m61Dlog
+
+                                               TPC2m61G         -0.03543
+                                                                  0.8526
+
+                                               TPC2m61N         -0.00848
+                                                                  0.9645
+
+                                               TPC2m61O          0.10853
+                                                                  0.5681
+
+                                               TPC2m61D          0.98105
+                                                                  <.0001
+
+                                               TPC2m61Glog      -0.03875
+                                                                  0.8389
+
+                                               TPC2m61Nlog      -0.00187
+                                                                  0.9922
+
+                                               TPC2m61Olog       0.14138
+                                                                  0.4561
+
+                                               TPC2m61Dlog       1.00000
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                      TPC2m61G      TPC2m61N      TPC2m61O      TPC2m61D   TPC2m61Glog   TPC2m61Nlog   TPC2m61Olog
+
+     TPC2m61G          1.00000      -0.07789       0.33415      -0.04072       1.00000      -0.07789       0.33415
+                                      0.6825        0.0711        0.8308        <.0001        0.6825        0.0711
+
+     TPC2m61N         -0.07789       1.00000       0.14422      -0.01580      -0.07789       1.00000       0.14422
+                        0.6825                      0.4470        0.9340        0.6825        <.0001        0.4470
+
+     TPC2m61O          0.33415       0.14422       1.00000       0.09614       0.33415       0.14422       1.00000
+                        0.0711        0.4470                      0.6133        0.0711        0.4470        <.0001
+
+     TPC2m61D         -0.04072      -0.01580       0.09614       1.00000      -0.04072      -0.01580       0.09614
+                        0.8308        0.9340        0.6133                      0.8308        0.9340        0.6133
+
+     TPC2m61Glog       1.00000      -0.07789       0.33415      -0.04072       1.00000      -0.07789       0.33415
+                        <.0001        0.6825        0.0711        0.8308                      0.6825        0.0711
+
+     TPC2m61Nlog      -0.07789       1.00000       0.14422      -0.01580      -0.07789       1.00000       0.14422
+                        0.6825        <.0001        0.4470        0.9340        0.6825                      0.4470
+
+     TPC2m61Olog       0.33415       0.14422       1.00000       0.09614       0.33415       0.14422       1.00000
+                        0.0711        0.4470        <.0001        0.6133        0.0711        0.4470
+
+     TPC2m61Dlog      -0.04072      -0.01580       0.09614       1.00000      -0.04072      -0.01580       0.09614
+                        0.8308        0.9340        0.6133        <.0001        0.8308        0.9340        0.6133
+
+
+                                                             TPC2m61Dlog
+
+                                               TPC2m61G         -0.04072
+                                                                  0.8308
+
+                                               TPC2m61N         -0.01580
+                                                                  0.9340
+
+                                               TPC2m61O          0.09614
+                                                                  0.6133
+
+                                               TPC2m61D          1.00000
+                                                                  <.0001
+
+                                               TPC2m61Glog      -0.04072
+                                                                  0.8308
+
+                                               TPC2m61Nlog      -0.01580
+                                                                  0.9340
+
+                                               TPC2m61Olog       0.09614
+                                                                  0.6133
+
+                                               TPC2m61Dlog       1.00000
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     3
+
+                                                   The CORR Procedure
+
+                  5  With Variables:  EXT_pro_159log EXT_pro_100sqrt nemt     EXT_pro_159 EXT_pro_100
+                  4       Variables:  TPC2m61G TPC2m61N TPC2m61O TPC2m61D
+
+
+                                                   Simple Statistics
+
+                 Variable                N        Mean     Std Dev      Median     Minimum     Maximum
+
+                 EXT_pro_159log         30     3.77029     0.42197     3.74224     3.11352     4.36182
+                 EXT_pro_100sqrt        30     5.34176     1.03671     5.58965     3.31662     7.00000
+                 nemt                   30     5.06667     2.77841     6.00000     1.00000     9.00000
+                 EXT_pro_159            30    47.18667    19.16251    42.20000    22.50000    78.40000
+                 EXT_pro_100            30    29.57333    10.74882    31.25000    11.00000    49.00000
+                 TPC2m61G               30     3.24800     0.94622     3.45000     1.38000     4.78000
+                 TPC2m61N               30     3.01067     0.88171     3.00000     1.63000     4.44000
+                 TPC2m61O               30     2.62467     0.97092     2.46500     1.23000     3.98000
+                 TPC2m61D               30     2.24733     0.80408     2.10000     1.02000     3.97000
+
+
+                                       Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                             TPC2m61G      TPC2m61N      TPC2m61O      TPC2m61D
+
+                        EXT_pro_159log        0.15013      -0.34867       0.15764      -0.03224
+                                               0.4284        0.0590        0.4054        0.8657
+
+                        EXT_pro_100sqrt      -0.01829       0.10831      -0.00865      -0.25007
+                                               0.9236        0.5689        0.9638        0.1826
+
+                        nemt                  0.11128      -0.38782       0.21731      -0.00100
+                                               0.5583        0.0342        0.2487        0.9958
+
+                        EXT_pro_159           0.13310      -0.28265       0.18233      -0.01951
+                                               0.4832        0.1302        0.3349        0.9185
+
+                        EXT_pro_100          -0.01452       0.10153      -0.00572      -0.23297
+                                               0.9393        0.5934        0.9761        0.2154
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                             TPC2m61G      TPC2m61N      TPC2m61O      TPC2m61D
+
+                        EXT_pro_159log        0.20227      -0.30655       0.21642      -0.08077
+                                               0.2838        0.0994        0.2507        0.6713
+
+                        EXT_pro_100sqrt      -0.02892       0.04584      -0.00445      -0.19068
+                                               0.8794        0.8099        0.9814        0.3128
+
+                        nemt                  0.15542      -0.41867       0.17395      -0.07934
+                                               0.4122        0.0213        0.3579        0.6768
+
+                        EXT_pro_159           0.20227      -0.30655       0.21642      -0.08077
+                                               0.2838        0.0994        0.2507        0.6713
+
+                        EXT_pro_100          -0.02892       0.04584      -0.00445      -0.19068
+                                               0.8794        0.8099        0.9814        0.3128
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     4
+
+                                                   The CORR Procedure
+
+                  5  With Variables:  EXT_pro_159log EXT_pro_100sqrt nemt     EXT_pro_159 EXT_pro_100
+                  4       Variables:  TPC2m61Glog TPC2m61Nlog TPC2m61Olog TPC2m61Dlog
+
+
+                                                   Simple Statistics
+
+                 Variable                N        Mean     Std Dev      Median     Minimum     Maximum
+
+                 EXT_pro_159log         30     3.77029     0.42197     3.74224     3.11352     4.36182
+                 EXT_pro_100sqrt        30     5.34176     1.03671     5.58965     3.31662     7.00000
+                 nemt                   30     5.06667     2.77841     6.00000     1.00000     9.00000
+                 EXT_pro_159            30    47.18667    19.16251    42.20000    22.50000    78.40000
+                 EXT_pro_100            30    29.57333    10.74882    31.25000    11.00000    49.00000
+                 TPC2m61Glog            30     1.12832     0.33835     1.23837     0.32208     1.56444
+                 TPC2m61Nlog            30     1.05753     0.31019     1.09847     0.48858     1.49065
+                 TPC2m61Olog            30     0.89179     0.39957     0.90194     0.20701     1.38128
+                 TPC2m61Dlog            30     0.74877     0.35666     0.74189     0.01980     1.37877
+
+
+                                       Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                          TPC2m61Glog   TPC2m61Nlog   TPC2m61Olog   TPC2m61Dlog
+
+                        EXT_pro_159log        0.19268      -0.33059       0.15840      -0.02980
+                                               0.3077        0.0744        0.4031        0.8758
+
+                        EXT_pro_100sqrt       0.00549       0.10191      -0.03674      -0.20498
+                                               0.9770        0.5921        0.8472        0.2772
+
+                        nemt                  0.07191      -0.38605       0.20276      -0.04367
+                                               0.7057        0.0351        0.2826        0.8187
+
+                        EXT_pro_159           0.17280      -0.26593       0.17675      -0.01351
+                                               0.3612        0.1555        0.3501        0.9435
+
+                        EXT_pro_100           0.01561       0.09244      -0.03882      -0.18537
+                                               0.9348        0.6271        0.8386        0.3267
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                          TPC2m61Glog   TPC2m61Nlog   TPC2m61Olog   TPC2m61Dlog
+
+                        EXT_pro_159log        0.20227      -0.30655       0.21642      -0.08077
+                                               0.2838        0.0994        0.2507        0.6713
+
+                        EXT_pro_100sqrt      -0.02892       0.04584      -0.00445      -0.19068
+                                               0.8794        0.8099        0.9814        0.3128
+
+                        nemt                  0.15542      -0.41867       0.17395      -0.07934
+                                               0.4122        0.0213        0.3579        0.6768
+
+                        EXT_pro_159           0.20227      -0.30655       0.21642      -0.08077
+                                               0.2838        0.0994        0.2507        0.6713
+
+                        EXT_pro_100          -0.02892       0.04584      -0.00445      -0.19068
+                                               0.8794        0.8099        0.9814        0.3128
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: EXT_pro_159log                                           
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2   0.67769   0.33885      2.04    0.1497
+                           Error                  27   4.48606   0.16615                    
+                           Corrected Total        29   5.16375                              
+
+                               Root MSE             0.40762    R-Square            0.1312
+                               Dependent Mean       3.77029    Adj R-Sq            0.0669
+                               Coeff Var           10.81126
+
+                                                  Parameter Estimates                        
+
+                          Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+                          -----------  --------  --------  --------------  --------  --------
+                          Intercept           1   4.00544         0.39609     10.11    <.0001
+                          TPC2m61Glog         1   0.18658         0.22591      0.83    0.4161
+                          TPC2m61Nlog         1  -0.42143         0.24641     -1.71    0.0987
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     6
+
+                                                 The NPAR1WAY Procedure
+                                 Wilcoxon Scores (Rank Sums) for Variable TPC2m61Nlog                 
+                                          Classified by Variable ext_grp_100                          
+
+                 ext_grp_100         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                 -----------  --------  -------------  -----------------  ----------------  ----------
+                 1                  10       101.0000           105.0000           13.2188     10.1000
+                 3                  10       109.0000           105.0000           13.2188     10.9000
+
+                                           Average scores were used for ties.
+
+                                                Wilcoxon Two-Sample Test          
+
+                                      Statistic                              Value
+                                      ----------------------------------  --------
+                                      Statistic (S)                       101.0000
+                                      Z                                    -0.3026
+                                      One-Sided Pr < Z                      0.3811
+                                      Two-Sided Pr > |Z|                    0.7622
+                                      t Approximation One-Sided Pr < Z      0.3827
+                                      t Approximation Two-Sided Pr > |Z|    0.7655
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         0.0916
+                                               DF                      1
+                                               Pr > Chi-Square    0.7622
+
+                                                   The Jenner System             09:12 Wednesday, December 9, 2026     7
+
+                                                  The TTEST Procedure
+                                                  Variable:  TPC2m61N
+
+                 ext_grp_100  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 10    2.9170    1.0149    0.3209    1.6300    4.1600
+                 3                                 10    3.0410    0.9135    0.2889    1.9400    4.4400
+                 Diff (1-2)   Pooled                    -0.1240    0.9655    0.4318                    
+                 Diff (1-2)   Satterthwaite             -0.1240              0.4318                    
+
+                 ext_grp_100  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                             2.9170    2.1910    3.6430    1.0149    0.6981    1.8528
+                 3                             3.0410    2.3875    3.6945    0.9135    0.6283    1.6676
+                 Diff (1-2)   Pooled          -0.1240   -1.0311    0.7831    0.9655    0.7295    1.4278
+                 Diff (1-2)   Satterthwaite   -0.1240   -1.0319    0.7839                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            18     -0.29    0.7773
+                                 Satterthwaite  Unequal      17.804     -0.29    0.7773
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9         9      1.23    0.7589
+
+

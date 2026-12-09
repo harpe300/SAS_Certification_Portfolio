@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the course bodyfat.csv */
+5          data bodyfat;
+6          	input fat abdom adipos age ankle biceps chest forearm free height hip knee neck thigh weight wrist;
+7          	datalines;
+48         	;
+49         run;
+NOTE: DATA WORK.BODYFAT
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.BODYFAT has 40 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+50
+51         proc contents data = bodyfat;
+52         run;
+NOTE: PROC CONTENTS data=WORK.BODYFAT
+
+53
+54         /* 1 */
+55
+56         proc reg data = bodyfat;
+57         	model fat = abdom adipos age ankle biceps chest forearm free height hip knee neck thigh weight wrist / selection = adjrsq;
+58         	output out = resid1 r = resid;
+59         	plot r.*nqq. /noline mse cframe=ligr;
+60         run; quit;
+NOTE: PROC REG data=WORK.BODYFAT
+
+NOTE: The data set WORK.RESID1 has 40 observations and 17 variables.
+61
+62         /* 2 */
+63
+64         proc univariate data = resid1 normal;
+65         	var resid;
+66         	histogram / normal;
+67         run;
+NOTE: PROC UNIVARIATE
+68
+69         /* 3 */
+70
+71         proc reg data = bodyfat;
+72         	model fat = abdom adipos ankle biceps chest forearm free height knee thigh weight wrist / dwprob;
+73         	plot r.*nqq. /noline mse cframe=ligr;
+74         	output out = resid1 r = resid;
+75         run; quit;
+NOTE: PROC REG data=WORK.BODYFAT
+
+NOTE: The data set WORK.RESID1 has 40 observations and 17 variables.
+76
+

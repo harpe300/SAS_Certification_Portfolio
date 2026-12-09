@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw5_ttest_anova",
+  "source_file": "STA3204_bind/HarperJ_5.sas",
+  "source_blob_sha": "eef26572adddc41fecf94d03fdd28ef5c90e4118",
+  "source_commit": "9bea8bbeb0815847a671f538cbacdb376bed5143",
+  "notes": "Problems 2-3 of assignment 5: one-sample, two-sample and paired PROC TTEST and PROC ANOVA with Tukey comparisons; sample rows for the _exp0_ library supplied in autoexec.sas, script lines unchanged"
+}

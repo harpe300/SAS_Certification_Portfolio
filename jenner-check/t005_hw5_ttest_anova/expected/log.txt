@@ -1,0 +1,133 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the course _exp0_ library */
+5          libname _exp0_ '.';
+NOTE: Library _EXP0_ assigned path=..
+6          data _exp0_.diabetes;
+7          	input pulse FastGluc PostGluc;
+8          	datalines;
+21         	;
+22         run;
+NOTE: DATA _EXP0_.DIABETES
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set _EXP0_.DIABETES has 12 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+23         data _exp0_.diameter;
+24         	input machine $ operator $ diameter;
+25         	datalines;
+38         	;
+39         run;
+NOTE: DATA _EXP0_.DIAMETER
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set _EXP0_.DIAMETER has 12 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         /* 2a */
+42         proc ttest data = _exp0_.diabetes h0=70 alpha=.05 sides=u;
+43         var pulse;
+44         run;
+NOTE: PROC TTEST data=_EXP0_.DIABETES
+
+NOTE: PROC TTEST statement used.
+45
+46         /* this function excecutes a t-test to see if the average heart rate is over 70 */
+47
+48         /* 2b */
+49
+50         data twob;
+51         set _exp0_.diabetes;
+52         Gluc = 'FastGluc';
+53         score = FastGluc;
+54         output;
+55         Gluc = 'PostGluc';
+56         score = PostGluc;
+57         output;
+58         run;
+NOTE: DATA WORK.TWOB
+
+
+NOTE: There were 12 observations read from the data set _EXP0_.DIABETES.
+NOTE: The data set WORK.TWOB has 24 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+59         /* in order to excecute the two-sample t-test, variables for different
+60         Glucose ratings and scores had to be created */
+61
+62         proc ttest data = twob;
+63         class Gluc;
+64         var score;
+65         run;
+NOTE: PROC TTEST data=WORK.TWOB
+
+NOTE: PROC TTEST statement used.
+66         /* this function is a two-sample t-test comparing the two categories of Glucose */
+67
+68         /* 2c */
+69
+70         proc ttest data = _exp0_.diabetes;
+71         paired FastGluc*PostGluc;
+72         run;
+NOTE: PROC TTEST data=_EXP0_.DIABETES
+
+NOTE: PROC TTEST statement used.
+73         /* this function excecutes a paired t-test of PostGluc scores against FastGluc */
+74
+75         /* 3a */
+76
+77         proc anova data = _exp0_.diameter;
+78         class machine;
+79         model diameter = machine;
+80         run;
+81         quit;
+NOTE: PROC ANOVA data=_EXP0_.DIAMETER
+
+82         /* this function is an anova test comparing the mean diameter size of each machine
+83         group against eachother. the class function assigns the categories to be compared */
+84
+85         /* 3b */
+86
+87         proc anova data = _exp0_.diameter;
+88         class machine;
+89         model diameter = machine;
+90         means machine / tukey lines;
+91         run;
+92         quit;
+NOTE: PROC ANOVA data=_EXP0_.DIAMETER
+
+93         /* the tukey lines statement allows one to parse out which groups differ
+94         siginificantly */
+95
+96         /* 3c */
+97
+98         proc anova data = _exp0_.diameter;
+99         class operator;
+100        model diameter = operator;
+101        run;
+102        quit;
+NOTE: PROC ANOVA data=_EXP0_.DIAMETER
+
+103
+104        /* 3d */
+105
+106        proc anova data = _exp0_.diameter;
+107        class operator;
+108        model diameter = operator;
+109        means operator / tukey cldiff;
+110        run;
+111        quit;
+NOTE: PROC ANOVA data=_EXP0_.DIAMETER
+
+112        /* the tukey cldiff statement works like the tukey lines statement, but presents
+113        the output differently */
+

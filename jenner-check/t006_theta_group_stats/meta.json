@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_theta_group_stats",
+  "source_file": "Misc_SAS_code/scripts/st81_GoNogo_avg_theta2_e112-pcatfd-rs32-t32s0e24-f32s1e29-fqA1-DMXacov-ROTvmx-fac2-stats.sas",
+  "source_blob_sha": "cf0f9f4ad41fccf41e90d195c18d744ac40d4ce0",
+  "source_commit": "9bea8bbeb0815847a671f538cbacdb376bed5143",
+  "notes": "Correlations, a regression, and Wilcoxon / t-tests between two outcome groups on the theta PC scores; sample rows supplied in autoexec.sas, the libname path rewritten to the current directory, analysis steps unchanged"
+}

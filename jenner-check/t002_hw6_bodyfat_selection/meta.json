@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw6_bodyfat_selection",
+  "source_file": "STA3204_bind/HarperJ_6.sas",
+  "source_blob_sha": "81b6a93f8308f766a345e0309ec2b8964c94a9eb",
+  "source_commit": "9bea8bbeb0815847a671f538cbacdb376bed5143",
+  "notes": "Problem 1 of assignment 6: PROC CORR plus PROC REG with forward/backward/stepwise/rsquare selection; sample bodyfat rows supplied in autoexec.sas, script lines unchanged"
+}

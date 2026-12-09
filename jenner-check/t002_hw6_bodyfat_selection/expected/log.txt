@@ -1,0 +1,58 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the course bodyfat dataset */
+5          data bodyfat;
+6          	input _fat age weight height chest abdomen hip thigh;
+7          	datalines;
+32         	;
+33         run;
+NOTE: DATA WORK.BODYFAT
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: The data set WORK.BODYFAT has 24 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+34
+35         /* J.Harper Assignment Six */
+36
+37         /* J.Harper Problem One */
+38         /* 1a */
+39
+40         data bodyfat;
+41         set work.bodyfat;
+42         run;
+NOTE: DATA WORK.BODYFAT
+
+
+NOTE: There were 24 observations read from the data set WORK.BODYFAT.
+NOTE: The data set WORK.BODYFAT has 24 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+43
+44         proc corr data = bodyfat;
+45         var _fat age weight height chest abdomen hip thigh;
+46         run;
+NOTE: PROC CORR data=WORK.BODYFAT
+
+47         /*proc corr creates the correlation matrix for the specified variables */
+48
+49         /* 1bcde */
+50
+51         proc reg data = bodyfat;
+52         Forward_Method:  model _fat = age weight height chest abdomen hip thigh/ selection = forward;
+53         Backward_Method: model _fat = age weight height chest abdomen hip thigh/ selection = backward;
+54         Stepwise_Method: model _fat = age weight height chest abdomen hip thigh/ selection = stepwise;
+55         All_Method:      model _fat = age weight height chest abdomen hip thigh/ selection = rsquare;
+56         run;
+57         /* proc reg performs a regression on the speficied variables, and the selection option allows
+58         one to choose what kind of method to use to try and fit a model to %fat (such as forward and
+59         stepwise */
+60
+NOTE: PROC REG data=WORK.BODYFAT
+
+

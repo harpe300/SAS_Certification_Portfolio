@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T09:12:40Z",
+  "_captured_run_id": "r_411c3637f51b492c97a632edb5ab6154",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set _EXP0_.DIABETES has 12 observations and 3 variables.",
+    "NOTE: The data set _EXP0_.DIAMETER has 12 observations and 3 variables.",
+    "NOTE: PROC TTEST data=_EXP0_.DIABETES",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T09:12:40Z",
+  "_captured_run_id": "r_5bd44b3a1a154e45921b98607782cf90",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BODYFAT has 40 observations and 16 variables.",
+    "NOTE: PROC CONTENTS data=WORK.BODYFAT",
+    "NOTE: PROC REG data=WORK.BODYFAT",
+    "NOTE: The data set WORK.RESID1 has 40 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
